@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../repos/stm32-simhub"
+		},
+		{
+			"name": "simhub",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
